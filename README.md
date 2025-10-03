@@ -92,7 +92,7 @@ jobs:
     git push -u origin my-feature-update
     ```
 4.  **Open a Pull Request:**  
-    - Observe the "PR Security Scan" workflow running.
+    - Observe the "PR Security Scan" workflow running.11
 5.  **Merge the PR:**  
     - The "Deploy Backend to Docker Hub" workflow will run on `main`.
 6.  **Check Docker Hub:**  
